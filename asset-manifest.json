@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/course-enrolment-portal/static/css/main.64784b42.css",
+    "main.js": "/course-enrolment-portal/static/js/main.968edd09.js",
+    "index.html": "/course-enrolment-portal/index.html",
+    "main.64784b42.css.map": "/course-enrolment-portal/static/css/main.64784b42.css.map",
+    "main.968edd09.js.map": "/course-enrolment-portal/static/js/main.968edd09.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.64784b42.css",
+    "static/js/main.968edd09.js"
+  ]
+}
